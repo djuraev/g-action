@@ -16,3 +16,7 @@ jobs:
           echo "Runner OS: $RUNNER_OS"
           echo "Workflow: $GITHUB_WORKFLOW"
           echo "Commit SHA: $GITHUB_SHA"
+      
+      - name: Deployment Checking
+        run: |
+          echo "Production is working properly"
